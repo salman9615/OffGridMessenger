@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="260dp"
+    android:height="260dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Concentric Radar Rings -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M 256,256 m -220,0 a 220,220 0 1,1 440,0 a 220,220 0 1,1 -440,0" />
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.4"
+        android:fillColor="#00000000"
+        android:pathData="M 256,256 m -170,0 a 170,170 0 1,1 340,0 a 170,170 0 1,1 -340,0" />
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.6"
+        android:fillColor="#00000000"
+        android:pathData="M 256,256 m -110,0 a 110,110 0 1,1 220,0 a 110,110 0 1,1 -220,0" />
+
+    <!-- Mesh Network Polygon Lines -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.8"
+        android:pathData="M 80,180 L 210,100 M 210,100 L 360,80 M 360,80 L 440,220 M 440,220 L 390,380 M 390,380 L 240,430 M 240,430 L 120,330 M 120,330 L 80,180 M 210,100 L 160,240 M 360,80 L 340,220 M 160,240 L 240,430 M 340,220 L 390,380" />
+
+    <!-- Outer Teal Nodes -->
+    <path android:fillColor="#2DD4BF" android:pathData="M 80,180 m -12,0 a 12,12 0 1,1 24,0 a 12,12 0 1,1 -24,0" />
+    <path android:fillColor="#2DD4BF" android:pathData="M 210,100 m -12,0 a 12,12 0 1,1 24,0 a 12,12 0 1,1 -24,0" />
+    <path android:fillColor="#2DD4BF" android:pathData="M 360,80 m -12,0 a 12,12 0 1,1 24,0 a 12,12 0 1,1 -24,0" />
+    <path android:fillColor="#2DD4BF" android:pathData="M 440,220 m -12,0 a 12,12 0 1,1 24,0 a 12,12 0 1,1 -24,0" />
+    <path android:fillColor="#2DD4BF" android:pathData="M 120,330 m -12,0 a 12,12 0 1,1 24,0 a 12,12 0 1,1 -24,0" />
+    <path android:fillColor="#2DD4BF" android:pathData="M 240,430 m -12,0 a 12,12 0 1,1 24,0 a 12,12 0 1,1 -24,0" />
+
+    <!-- Amber Node with Ring -->
+    <path android:strokeColor="#F59E0B" android:strokeWidth="5" android:fillColor="#00000000" android:pathData="M 390,380 m -22,0 a 22,22 0 1,1 44,0 a 22,22 0 1,1 -44,0" />
+    <path android:fillColor="#F59E0B" android:pathData="M 390,380 m -14,0 a 14,14 0 1,1 28,0 a 14,14 0 1,1 -28,0" />
+
+    <!-- Center Teal Speech Bubble with 3 Dots -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 220,200 L 292,200 C 314,200 332,218 332,240 L 332,280 C 332,302 314,320 292,320 L 240,320 L 210,345 L 218,320 L 220,320 C 198,320 180,302 180,280 L 180,240 C 180,218 198,200 220,200 Z" />
+
+    <!-- 3 Navy Dots inside Speech Bubble -->
+    <path android:fillColor="#0B1220" android:pathData="M 220,260 m -7,0 a 7,7 0 1,1 14,0 a 7,7 0 1,1 -14,0" />
+    <path android:fillColor="#0B1220" android:pathData="M 256,260 m -7,0 a 7,7 0 1,1 14,0 a 7,7 0 1,1 -14,0" />
+    <path android:fillColor="#0B1220" android:pathData="M 292,260 m -7,0 a 7,7 0 1,1 14,0 a 7,7 0 1,1 -14,0" />
+
+</vector>

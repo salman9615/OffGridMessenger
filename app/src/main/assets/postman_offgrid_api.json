@@ -1,0 +1,66 @@
+{
+  "info": {
+    "name": "OffGrid Messenger Web Services API Collection",
+    "description": "Postman API Collection for testing OffGrid Messenger Web & Cloud Sync Endpoints (Assignment 4 Task 2).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth - User Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"salman\",\n  \"password\": \"pass123\"\n}"
+        },
+        "url": {
+          "raw": "https://api.offgridmessenger.com/v1/auth/login",
+          "protocol": "https",
+          "host": [ "api", "offgridmessenger", "com" ],
+          "path": [ "v1", "auth", "login" ]
+        }
+      }
+    },
+    {
+      "name": "P2P - Register Device Identity",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"e1b2c3d4-0000-1111-2222-333344445555\",\n  \"fullName\": \"Muhammad Salman\",\n  \"publicKey\": \"base64EncodedPublicKeyString...\"\n}"
+        },
+        "url": {
+          "raw": "https://api.offgridmessenger.com/v1/peers/register",
+          "protocol": "https",
+          "host": [ "api", "offgridmessenger", "com" ],
+          "path": [ "v1", "peers", "register" ]
+        }
+      }
+    },
+    {
+      "name": "Sync - Post Offline Message Queue",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"recipientId\": \"f9a8b7c6-1111-2222-3333-444455556666\",\n  \"messageText\": \"Hello from OffGrid Mesh!\",\n  \"timestamp\": 1700000000000\n}"
+        },
+        "url": {
+          "raw": "https://api.offgridmessenger.com/v1/sync/messages",
+          "protocol": "https",
+          "host": [ "api", "offgridmessenger", "com" ],
+          "path": [ "v1", "sync", "messages" ]
+        }
+      }
+    }
+  ]
+}

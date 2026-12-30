@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Teal Speech Bubble Outline -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="20"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M 120,60 L 392,60 C 425,60 452,87 452,120 L 452,320 C 452,353 425,380 392,380 L 220,380 L 140,450 L 160,380 L 120,380 C 87,380 60,353 60,320 L 60,120 C 60,87 87,60 120,60 Z" />
+
+    <!-- Mesh Network Lines inside Speech Bubble -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="12"
+        android:strokeLineCap="round"
+        android:pathData="M 256,150 L 180,240 M 256,150 L 332,240 M 180,240 L 332,240 M 180,240 L 256,300 M 332,240 L 256,300 M 256,150 L 256,300" />
+
+    <!-- Mesh Nodes (Teal Outer Nodes) -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 256,150 m -18,0 a 18,18 0 1,1 36,0 a 18,18 0 1,1 -36,0" />
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 180,240 m -18,0 a 18,18 0 1,1 36,0 a 18,18 0 1,1 -36,0" />
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 332,240 m -18,0 a 18,18 0 1,1 36,0 a 18,18 0 1,1 -36,0" />
+
+    <!-- Center/Bottom Mesh Node (Orange/Amber #F59E0B) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 256,300 m -22,0 a 22,22 0 1,1 44,0 a 22,22 0 1,1 -44,0" />
+
+</vector>

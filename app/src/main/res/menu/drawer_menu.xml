@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_home"
+            android:title="@string/module_home"
+            android:icon="@drawable/ic_home" />
+        <item
+            android:id="@+id/drawer_chats"
+            android:title="@string/module_chats"
+            android:icon="@drawable/ic_chats" />
+        <item
+            android:id="@+id/drawer_nearby"
+            android:title="@string/nearby"
+            android:icon="@drawable/ic_nearby" />
+        <item
+            android:id="@+id/drawer_profile"
+            android:title="@string/module_profile"
+            android:icon="@drawable/ic_profile" />
+        <item
+            android:id="@+id/drawer_logout"
+            android:title="@string/logout"
+            android:icon="@drawable/ic_logout" />
+    </group>
+</menu>

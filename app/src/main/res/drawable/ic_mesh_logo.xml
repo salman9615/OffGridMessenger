@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Dark Navy Squircle Background -->
+    <path
+        android:fillColor="#0E1935"
+        android:pathData="M 112,0 L 400,0 C 480,0 512,32 512,112 L 512,400 C 512,480 480,512 400,512 L 112,512 C 32,512 0,480 0,400 L 0,112 C 0,32 32,0 112,0 Z" />
+
+    <!-- Teal 3x3 Grid Mesh Lines -->
+    <path
+        android:strokeColor="#207B83"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:pathData="M 128,128 L 384,128 M 128,256 L 384,256 M 128,384 L 384,384 M 128,128 L 128,384 M 256,128 L 256,384 M 384,128 L 384,384" />
+
+    <!-- 8 Teal Outer Mesh Nodes -->
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 128,128 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 256,128 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 384,128 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 128,256 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 384,256 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 128,384 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 256,384 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+    <path
+        android:fillColor="#4FE0C8"
+        android:pathData="M 384,384 m -28,0 a 28,28 0 1,1 56,0 a 28,28 0 1,1 -56,0" />
+
+    <!-- 1 Bright White Center Mesh Node -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 256,256 m -42,0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+
+</vector>

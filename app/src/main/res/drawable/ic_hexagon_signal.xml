@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Teal Hexagon Path -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:fillColor="#111A2E"
+        android:pathData="M 50,8 L 88,30 L 88,70 L 50,92 L 12,70 L 12,30 Z" />
+
+    <!-- Signal Arcs inside Hexagon -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 32,40 A 24,24 0 0,1 68,40" />
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 38,48 A 16,16 0 0,1 62,48" />
+
+    <!-- Amber Center Signal Dot -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 50,56 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0" />
+
+</vector>

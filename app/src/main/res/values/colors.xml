@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen background (Light Mode Default) -->
+    <color name="navy">#F4F7FA</color>
+    <color name="screen_bg">#F4F7FA</color>
+
+    <!-- Card / surface -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface2">#E8EEF5</color>
+    <color name="raised_surface">#E8EEF5</color>
+
+    <!-- Borders & Dividers -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="input_border">#94A3B8</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#0B1220</color>
+    <color name="text_secondary">#334155</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- Accent & Links -->
+    <color name="purple">#0B1220</color>
+    <color name="purple_dark">#0B1220</color>
+    <color name="blue">#2563EB</color>
+    <color name="accent_teal">#2DD4BF</color>
+    <color name="teal">#2DD4BF</color>
+    <color name="link_color">#0F766E</color>
+
+    <!-- Status & Alerts -->
+    <color name="signal_amber">#F59E0B</color>
+    <color name="signal_amber_text">#B45309</color>
+    <color name="danger">#DC2626</color>
+    <color name="success">#2DD4BF</color>
+    <color name="warning">#F59E0B</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Chat Bubble Colors (Light Mode) -->
+    <color name="chat_bg">#F4F7FA</color>
+    <color name="bubble_sent">#2DD4BF</color>
+    <color name="bubble_sent_text">#0B1220</color>
+    <color name="bubble_sent_time">#134E4A</color>
+    <color name="bubble_received">#E8EEF5</color>
+    <color name="bubble_received_text">#0B1220</color>
+    <color name="bubble_received_time">#64748B</color>
+
+    <!-- Navigation Tint -->
+    <color name="nav_selected">#0F766E</color>
+    <color name="header_green">#0F766E</color>
+
+    <!-- Button Text Colors (Light Mode) -->
+    <color name="primary_btn_bg">#0B1220</color>
+    <color name="primary_btn_text">#FFFFFF</color>
+</resources>
