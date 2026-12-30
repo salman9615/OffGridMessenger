@@ -1,7 +1,7 @@
 package com.example.offgridmessenger.ui;
 
 import com.example.offgridmessenger.ui.dialogs.QrIdentityDialog;
-import com.example.offgridmessenger.util.Session;
+import com.example.offgridmessenger.util.BatteryOptimizationHelper;
 import com.example.offgridmessenger.util.Session;
 import android.Manifest;
 import android.bluetooth.BluetoothAdapter;
@@ -297,22 +297,31 @@ public class HomeActivity extends AppCompatActivity implements MeshManager.MeshL
 
     @Override
     public boolean onOptionsItemSelected(MenuItem i) {
-        if (i.getItemId() == R.id.action_qr_code) {
+        int id = i.getItemId();
+        if (id == R.id.action_qr_code) {
             QrIdentityDialog.newInstance()
                     .show(getSupportFragmentManager(), "qr_identity");
             return true;
-        } else if (i.getItemId() == R.id.action_logout) {
+        } else if (id == R.id.action_logout) {
             logout();
             return true;
-        } else if (i.getItemId() == R.id.action_about) {
+        } else if (id == R.id.action_about) {
             showAboutDialog();
             return true;
-        } else if (i.getItemId() == R.id.action_refresh) {
-            SharedPreferences prefs = getSharedPreferences("offgrid_user", MODE_PRIVATE);
+        } else if (id == R.id.action_refresh) {
             MeshManager mesh = MeshManager.getInstance(this);
             mesh.stopMesh();
             mesh.startMesh(Session.username(this, "OffGridUser"));
-            Toast.makeText(this, "Mesh refreshed", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Mesh refreshed & restarted", Toast.LENGTH_SHORT).show();
+            return true;
+        } else if (id == R.id.action_battery_guide) {
+            BatteryOptimizationHelper.showBatteryOptimizationDialog(this);
+            return true;
+        } else if (id == R.id.action_privacy_policy) {
+            PrivacyPolicyDialog.newInstance().show(getSupportFragmentManager(), "privacy");
+            return true;
+        } else if (id == R.id.action_crash_logs) {
+            CrashLogViewerDialog.newInstance().show(getSupportFragmentManager(), "crash_logs");
             return true;
         }
         return super.onOptionsItemSelected(i);
